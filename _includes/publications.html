@@ -8,14 +8,7 @@
         <div class="paper-box-image">
           <div>
             <div class="badge">{{ publication.badge | escape }}</div>
-            {% if publication.image_credit %}
-              {% assign credit_id = publication.image_credit | slugify %}
-              <a href="{{ '/image-credits/' | relative_url }}#{{ credit_id | escape }}" title="{% if page_lang == 'en' %}Image credits{% else %}图片署名{% endif %}">
-                <img src="{{ publication.image | relative_url | escape }}" alt="{{ publication.image_alt | escape }}" loading="lazy">
-              </a>
-            {% else %}
-              <img src="{{ publication.image | relative_url | escape }}" alt="{{ publication.image_alt | escape }}" loading="lazy">
-            {% endif %}
+            <img src="{{ publication.image | relative_url | escape }}" alt="{{ publication.image_alt | escape }}" loading="lazy">
           </div>
         </div>
       {% endif %}
