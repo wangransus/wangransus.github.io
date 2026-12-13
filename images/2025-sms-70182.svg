@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Resisted sprint training</title>
+  <desc id="desc">A runner accelerating on a track while towing a weighted sled.</desc>
+  <rect width="640" height="360" fill="#f2f7fa"/>
+  <path d="M0 280H640V360H0Z" fill="#e3edf3"/>
+  <circle cx="460" cy="160" r="120" fill="#e0edf3"/>
+  <path d="M0 281H640M0 292H640" fill="none" stroke="#a8becd" stroke-width="2"/>
+  <path d="M537 130h49m-38 18h52m-54 18h25" fill="none" stroke="#8bb5c6" stroke-width="4" stroke-linecap="round"/>
+  <path d="M153 265L341 201" fill="none" stroke="#137a83" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 7"/>
+  <path d="M65 266l12 10h85l15-10M79 266h83M113 262v-34" fill="none" stroke="#243851" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="88" y="249" width="50" height="12" rx="4" fill="#137a83"/>
+  <rect x="95" y="234" width="37" height="12" rx="4" fill="#137a83"/>
+  <path d="M342 199l-55 28-30 41m92-69 57 25-25 42" fill="none" stroke="#243851" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M255 268h-20m145-1 22 4" fill="none" stroke="#243851" stroke-width="10" stroke-linecap="round"/>
+  <path d="M341 196l49-50" fill="none" stroke="#137a83" stroke-width="25" stroke-linecap="round"/>
+  <path d="M382 155l30 31 28-25m-58-7-44 13-23-19" fill="none" stroke="#243851" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="415" cy="120" r="17" fill="#243851"/>
+  <text x="34" y="324" fill="#203a56" font-family="system-ui, sans-serif" font-size="23" font-weight="700" letter-spacing="1">RESISTED SPRINT TRAINING</text>
+  <text x="35" y="346" fill="#466881" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.1">SYSTEMATIC REVIEW AND META-ANALYSIS</text>
+</svg>
