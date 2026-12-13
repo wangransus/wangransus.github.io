@@ -18,14 +18,19 @@
   web_url: "https://zgty.cbpt.cnki.net/portal/journal/portal/client/paper/9aa26310534f11d9ce1b7b03ef8ab6c7"
   pdf_url: "/docs/2026中国体育科技.pdf"
 - badge: "Scand J Med Sci Sports 2025"
-  image: "/images/2025-sms-70182.svg"
-  image_alt: "Illustration of an athlete performing a resisted sprint with a weighted sled"
+  image: "/images/2025-sms-70182-sled-photo.jpg"
+  image_alt: "Athlete in a starting stance with a waist harness attached to a weighted sled"
+  image_credit: "Cahill et al. (2019), Figure 1"
+  image_credit_url: "https://doi.org/10.3390/sports7050119"
+  image_license: "CC BY 4.0"
+  image_license_url: "https://creativecommons.org/licenses/by/4.0/"
+  image_modified: true
   citation: >-
     Xu K, Jukic I, Cross MR, Hicks DS, Yin M, Zhong Y, Tang W, Li Y, Liang Z,
     **Wang R\***, Morin JB, Girard O. Effects of Resisted-Sprint Training on
     Sprint Performance and Mechanics: A Systematic Review and Meta-Analysis
     Focusing on Load Magnitude[J]. *Scandinavian Journal of Medicine & Science
-    in Sports*, 2025, 35(12): e70182. (通讯作者)
+    in Sports*, 2025, 35(12): e70182. (通讯作者；SCI收录；中科院二区期刊)
   web_url: "https://doi.org/10.1111/sms.70182"
 - badge: "Sports 2025"
   image: "/images/2025Sports.jpg"

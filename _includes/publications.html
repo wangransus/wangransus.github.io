@@ -20,6 +20,14 @@
             <a href="{{ publication.pdf_url | relative_url | escape }}">{{ locale.download_label | escape }}</a>
           {% endif %}
         </p>
+        {% if publication.image_credit %}
+          <p><small>
+            {% if page_lang == "en" %}Photo:{% else %}配图来源：{% endif %}
+            <a href="{{ publication.image_credit_url | escape }}">{{ publication.image_credit | escape }}</a>
+            · <a href="{{ publication.image_license_url | escape }}">{{ publication.image_license | escape }}</a>
+            {% if publication.image_modified %}· {% if page_lang == "en" %}white margin added{% else %}已加留白{% endif %}{% endif %}
+          </small></p>
+        {% endif %}
       </div>
     </article>
   {% endfor %}
